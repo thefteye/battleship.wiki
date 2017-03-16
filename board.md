@@ -1,0 +1,1 @@
+![](resource\image\Battleship_game_board.svg.png)
