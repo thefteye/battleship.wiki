@@ -13,7 +13,7 @@ The screen above is an example of what will be displayed while the game is loadi
 
 2. Main Menu Screen 
 
-![](https://www.google.com.au/search?q=battleship+game+play+online&espv=2&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiA8oqeiPjSAhUCS7wKHdUiAQwQ_AUIBigB&biw=1294&bih=735#tbm=isch&q=battleship+game+menu+screen&*&imgrc=IWgayRKf9y7fEM:)
+![](https://github.com/thefteye/battleship/blob/new-branch/flowchart/main_menu.png)
 
 The above is an example of the main menu screen with added functionalities.
 
@@ -25,13 +25,13 @@ The above is an example of the game board screen.
 
 4. Game Screen
 
-![](https://www.google.com.au/search?q=battleship+game+play+online&espv=2&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiA8oqeiPjSAhUCS7wKHdUiAQwQ_AUIBigB&biw=1294&bih=735#tbm=isch&q=battleship+game+screen&*&imgdii=LsaBDU-UCkXrGM:&imgrc=SvU2hA-AtmfElM:)
+![](https://github.com/thefteye/battleship/blob/new-branch/flowchart/game_screen.gif)
 
 The above is an example of the game screen.
 
 5.End Screen
 
-![](https://www.google.com.au/search?q=battleship+game+play+online&espv=2&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiA8oqeiPjSAhUCS7wKHdUiAQwQ_AUIBigB&biw=1294&bih=735#tbm=isch&q=battleship+end+screen&*&imgrc=wNxESwEXi-gPaM:)
+![](https://github.com/thefteye/battleship/blob/new-branch/flowchart/end_screen.jpeg)
 
 The above is an example of the end screen.
 
