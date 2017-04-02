@@ -8,4 +8,6 @@
 
 **[[Gameplay]]**
 
+**[[Functional Issues]]**
+
 **[[Assets]]**
