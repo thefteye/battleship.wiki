@@ -19,12 +19,15 @@ GameController is responsible for controlling the game, such as; managing user i
 The GameLogic file is responsible for instalising the Battlship Game Screen (800x600) and playing the SwinGame intro video and music.
 
 * **Game Resources** **(NO DOCUMENTATION)**
-
-
+Game Resources is responsible for loading all the game required resources. This includes all the sound files, music files, font types, background images, explosion images, deployment images and ship images. It is also responsible for playing the SwinGame introduction music and cutscreen.
 
 * **GameState**
 
+GameState represents the state the Battleship game is in. The states include, ViewingMainMenu, ViewingGameMenu, ViewingHighScores, AlteringSettings, Deploying, Discovering and Quitting.
+
 * **HighScoreController**
+
+HighScoreController is responsible for collecting players' high score data and then displaying it. It is responsible for saving all high scores into a file and also reading all high scores from file and drawing it onto the game screen. Finally, it also sorts the high scores from lowest to highest. 
 
 * **MenuController**
 
