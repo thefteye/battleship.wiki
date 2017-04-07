@@ -19,6 +19,7 @@ GameController is responsible for controlling the game, such as; managing user i
 The GameLogic file is responsible for instalising the Battlship Game Screen (800x600) and playing the SwinGame intro video and music.
 
 * **Game Resources** **(NO DOCUMENTATION)**
+
 Game Resources is responsible for loading all the game required resources. This includes all the sound files, music files, font types, background images, explosion images, deployment images and ship images. It is also responsible for playing the SwinGame introduction music and cutscreen.
 
 * **GameState**
@@ -31,7 +32,11 @@ HighScoreController is responsible for collecting players' high score data and t
 
 * **MenuController**
 
-* **UtilityFunctions**
+The MenuController is responsible for drawing the menu and interaction buttons in the menu for the game. This includes all the text like Settings, Score, Play, Quit, Easy, Medium and Hard. MenuController is also responsible for handling and processing user input throughout the main menu. 
+
+* **UtilityFunctions** **(NO DOCUMENTATION)**
+
+UtilityFunctions represents all the methods of utility in drawing and interacting with the mouse throughout the game. This consists of determining if mouse is in a rectangle, drawing the players battleship grid and ships, displaying message and playing sound and animation if mouse click is on boat or if a miss.
 
 * **AIHardPlayer**
 
