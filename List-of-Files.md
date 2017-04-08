@@ -55,25 +55,33 @@ UtilityFunctions represents all the methods of utility in drawing and interactin
 * **ISeaGrid**
 
 * **Player**
+
 The Player has its own player grid and can see an enemy grid to check if all ships are deployed and if all ships are destroyed. The Player can also attach.
 
 * **ResultOfAttack**
+
 The ResultOfAttack is responsible for storing the result of an attack.
 
 * **SeaGrid**
+
 The SeaGrid represents the grid upon which the ships are deployed.
 
 * **SeaGridAdapter**
+
 The SeaGridAdapter is responsible for allowing for the change in a sea grid view. Whenever a ship is represented it changes the view into a sea tile instead of a ship tile.
 
 * **Ship**
+
 The Ship represents all the details about Ship in game. For example the ship name, size, number of hits that taken and the location. It is able to add ship tiles, clear the tile back to a sea tile, hits taken and if ships are deployed and destroyed.
 
 * **ShipName**
+
 The ShipName responsible for store names of all the ships in the game.
 
 * **Tile**
+
 The Tile is responsible for checking tile location on the grid, if it is a ship there and if it has been shot before during the game.
 
 * **TileView**
+
 The TileView is responsible for storing the values that are visable for a given tile.
