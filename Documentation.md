@@ -11,7 +11,7 @@
     Private _hits As Integer **'hit that player has taken**
     Private _misses As Integer **'misses that player make**
 
-**    ''' <summary>**
+    **''' <summary>**
     **''' The number of hits the player has made**
     **''' </summary>**
     **''' <value>hits taken</value>**
