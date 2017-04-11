@@ -142,8 +142,8 @@
 >        dCol = 0
 >     End If
 
-`     **'check ship if it fits the board**`
-     `If currentRow < 0 Or currentRow >= Width Or currentCol < 0 Or currentCol >= Height Then`
-         `Throw New InvalidOperationException("Ship can't fit on the board")`
-     `End If`
+>      **'check ship if it fits the board**
+>      If currentRow < 0 Or currentRow >= Width Or currentCol < 0 Or currentCol >= Height Then
+>          Throw New InvalidOperationException("Ship can't fit on the board")
+>      End If
 
