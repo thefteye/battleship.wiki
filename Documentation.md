@@ -65,7 +65,7 @@ In code base there are some of codes that don't have comments which are explaini
 >                 Dim x As Integer = _Random.Next(0, 11)
 >                 Dim y As Integer = _Random.Next(0, 11)
 
-* In Ship.cb file
+* In Ship.vb file
 
 >     Private _shipName As ShipName **'shipe name**
 >     Private _sizeOfShip As Integer **'size of ship**
