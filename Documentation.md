@@ -2,14 +2,15 @@
 
 *  In Player.vb files:
 
-    Private _Ships As New Dictionary(Of ShipName, Ship)() **'ships of player**
-    Private _playerGrid As New SeaGrid(_Ships) **'player grid**
-    Private _enemyGrid As ISeaGrid **'enemy grid**
-    Protected _game As BattleShipsGame **'battle ship game**
+>     Private _Ships As New Dictionary(Of ShipName, Ship)() **'ships of player**
 
-    Private _shots As Integer **'shots that player made**
-    Private _hits As Integer **'hit that player has taken**
-    Private _misses As Integer **'misses that player make**
+>     Private _playerGrid As New SeaGrid(_Ships) **'player grid**
+>     Private _enemyGrid As ISeaGrid **'enemy grid**
+>     Protected _game As BattleShipsGame **'battle ship game**
+
+>     Private _shots As Integer **'shots that player made**
+>     Private _hits As Integer **'hit that player has taken**
+>     Private _misses As Integer **'misses that player make**
 
     **''' <summary>**
     **''' The number of hits the player has made**
