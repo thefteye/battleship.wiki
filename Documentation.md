@@ -1,4 +1,4 @@
-# In code base there are some of codes that don't have comments which are explaining the use of code. This list below is representing these codes after adding comment. The comment is represented in bold text.
+In code base there are some of codes that don't have comments which are explaining the use of code. This list below is representing these codes after adding comments which are between double star quote.
 
 *  In Player.vb files:
 
