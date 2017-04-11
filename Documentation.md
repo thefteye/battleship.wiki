@@ -38,7 +38,7 @@ In code base there are some of codes that don't have comments which are explaini
 >     Public Sub New(ByVal controller As BattleShipsGame)
 >         _game = controller
 
->         'for each ship add the ships name so the seagrid knows about them
+>         **'for each ship add the ships name so the seagrid knows about them**
 >         For Each name As ShipName In [Enum].GetValues(GetType(ShipName))
 >             If name <> ShipName.None Then
 >                 _Ships.Add(name, New Ship(name))
@@ -55,13 +55,10 @@ In code base there are some of codes that don't have comments which are explaini
 >         Dim placementSuccessful As Boolean
 >         Dim heading As Direction
 
->         'for each ship to deploy in shipist
+>         **'for each ship to deploy in ship list**
 >         For Each shipToPlace As ShipName In [Enum].GetValues(GetType(ShipName))
-
 >             If shipToPlace = ShipName.None Then Continue For
-
 >             placementSuccessful = False
-
 >             'generate random position until the ship can be placed
 >             Do
 >                 Dim dir As Integer = _Random.Next(2)
@@ -107,7 +104,6 @@ In code base there are some of codes that don't have comments which are explaini
 >     Public Sub New(ByVal ship As ShipName)
 >         _shipName = ship
 >         _tiles = New List(Of Tile)()
-
 >         'gets the ship size from the enumarator
 >         _sizeOfShip = _shipName
 >     End Sub
@@ -121,7 +117,7 @@ In code base there are some of codes that don't have comments which are explaini
 >         End Get
 >     End Property
 
-      **''' <summary>**
+>     **''' <summary>**
 >     **''' Hit returns all hits that the ship taken when the ship is hit more than 1 time**
 >     **''' </summary>**
 >     Public Sub Hit()
