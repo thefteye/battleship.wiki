@@ -143,3 +143,25 @@ In code base there are some of codes that don't have comments which are explaini
 >          Throw New InvalidOperationException("Ship can't fit on the board")
 >      End If
 
+* In GameLogic.vb
+>     ''' <summary>
+>     ''' **The GameLogic is responsible for creating the Battleship game screen
+>     ''' aswell as playing the SwinGame intro music and cutscreen.**
+>     ''' </summary>
+
+* In GameResources.vb
+>     ''' <summary>
+>     ''' **The GameResources is responsible for loading game required resources.
+>     ''' This includes all the sound files, music files, font types, background images, explosion images,
+>     ''' deployment images (like Up, Down, Left, Right arrows for orientation) and ship images.
+>     ''' aswell as playing the SwinGame intro music and cutscreen.**
+>     ''' </summary>
+
+* In UtilityFunctions.vb
+>     ''' <summary>
+>     ''' Plays sound and animation of explosion if user clicks on enemy boat.
+>     ''' </summary>
+
+>     ''' <summary>
+>     ''' Plays sound and animation of explosion if user clicks on enemy boat.
+>     ''' </summary>
