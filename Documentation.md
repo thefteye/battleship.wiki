@@ -23,7 +23,7 @@ In code base there are some of codes that don't have comments which are explaini
 >     End Property
 
 >     **''' <summary>**
->     **''' ReadyToDeploy returns true if ship is destroyed**
+>     **''' IsDestroyed returns true if ship is destroyed**
 >     **''' </summary>**
 >     Public ReadOnly Property IsDestroyed() As Boolean
 >         Get
