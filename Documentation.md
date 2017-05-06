@@ -15,7 +15,7 @@ In code base there are some of codes that don't have comments which are explaini
 >     **''' The number of hits the player has made**
 >     **''' </summary>**
 >     **''' <value>hits taken</value>**
->     **''' <returns>teh number of hits taken</returns>**
+>     **''' <returns>the number of hits taken</returns>**
 >     Public ReadOnly Property Hits() As Integer
 >         Get
 >             Return _hits
@@ -33,7 +33,7 @@ In code base there are some of codes that don't have comments which are explaini
 >     End Property
 
 >     **''' <summary>**
->     **''' Add ship name so seagrid know to reandomize deployment**
+>     **''' Add ship name so seagrid know to randomize deployment**
 >     **''' </summary>  **
 >     Public Sub New(ByVal controller As BattleShipsGame)
 >         _game = controller
@@ -50,7 +50,7 @@ In code base there are some of codes that don't have comments which are explaini
 >     **''' <summary>**
 >     **''' Generate random ship deployment on the board**
 >     **''' </summary>**
->     **''' <returns>the result of randomize ship deplotment</returns>**            
+>     **''' <returns>the result of randomize ship deployment</returns>**            
 >     Public Overridable Sub RandomizeDeployment()
 >         Dim placementSuccessful As Boolean
 >         Dim heading As Direction
@@ -67,7 +67,7 @@ In code base there are some of codes that don't have comments which are explaini
 
 * In Ship.vb file
 
->     Private _shipName As ShipName **'shipe name**
+>     Private _shipName As ShipName **'ship name**
 >     Private _sizeOfShip As Integer **'size of ship**
 >     Private _hitsTaken As Integer = 0 **'hit that ship has taken**
 >     Private _tiles As List(Of Tile) **'tile to deploy a ship**
@@ -104,7 +104,7 @@ In code base there are some of codes that don't have comments which are explaini
 >     Public Sub New(ByVal ship As ShipName)
 >         _shipName = ship
 >         _tiles = New List(Of Tile)()
->         'gets the ship size from the enumarator
+>         'gets the ship size from the enumerator
 >         _sizeOfShip = _shipName
 >     End Sub
 
