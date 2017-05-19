@@ -39,27 +39,36 @@ The MenuController is responsible for drawing the menu and interaction buttons i
 UtilityFunctions represents all the methods of utility in drawing and interacting with the mouse throughout the game. This consists of determining if mouse is in a rectangle, drawing the players battleship grid and ships, displaying message and playing sound and animation if mouse click is on boat or if a miss.
 
 * **AIHardPlayer**
+
 This class defines another type of AI player with hard difficulty. It has the following behaviours: It will know the direction of ship when it would have found and hit 2 files and will try to destroy the ship. If the ship is not destroyed it will shoot the other way. If ship still not destroyed AI will know it has hit multiple ships and will try to hit around the tiles to destroy the ships.
 
 * **AIMediumPlayer**
+
 This class defines another type of AI player with medium difficulty. It has the following behaviours: It will try and destroy a ship if it founds one.
 
 * **AIOption**
+
 It is an enumeration list of 3 options that are easy, medium and hard.
 
 * **AIPlayer**
+
 This class defines an AI player which have the following behaviours: it can randomly deploy ships, it can generate coordinates and shoot tiles.
 
 * **AttackResult**
+
 This class is responsible for giving the result after a shot has been made. For example displaying hit or miss.
 
 * **BattleShipsGame**
-This class is responsible for deploying the ships at the game screen and adding the players before the start of the game. Basically, it controls the real-time game processes, for example delegating attack notifications of the end of an attack by a player, deploys both players on the game screen, swapping shooting between players and to check if a player has been shot, exiting the game when all ships are destroyed etc. 
+
+This class is responsible for deploying the ships at the game screen and adding the players before the start of the game. 
+Basically, it controls the real-time game processes, for example delegating attack notifications of the end of an attack by a player, deploys both players on the game screen, swapping shooting between players and to check if a player has been shot, exiting the game when all ships are destroyed etc. 
 
 * **Direction**
+
 It is an enumeration which enlists the options for the ships direction. The options are LeftRigt and UpDown.
 
 * **ISeaGrid**
+
 This is a read only interface of the grid. It controls the functioning of being able to see and attack the opponents grid.
 
 * **Player**
