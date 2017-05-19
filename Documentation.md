@@ -165,3 +165,14 @@ In code base there are some of codes that don't have comments which are explaini
 >     ''' <summary>
 >     ''' Plays sound and animation of explosion if user clicks on enemy boat.
 >     ''' </summary>
+
+* In Player.vb 
+>     ... <summary>
+>     ... public Player(BattleShipsGame controller): 
+>         comment:- It is a constructor. Creates an instance of the class when the program is first run.
+>     ... </summary>
+>     ... <summary>
+>     ... public virtual void RandomizeDeployment():
+>     ... comment:- It checks if the ships have been placed by the user, If not it will run do loop which will randomize
+>     ...           the placement of the ships.
+>     ...</summary>
