@@ -9,3 +9,10 @@
 * FileDialog_Scroll image file in Resources\images
 * Swinburne image file in Resources\images
 * SwingameAni image file in Resources\images
+* Resources/images/FileDialog_Active.png
+* Resources/images/FileDialog_Background.png
+* Resources/images/FileDialog_Inactive.png
+* Resources/images/FileDialog_Active.png
+* Resources/images/SwinGameAni.png
+* Resources/images/FileDialog_ScrollSmall.png
+* Resources/images/FileDialog_Scroll.png
